@@ -30,18 +30,19 @@
 <style>
 :root { --brand: #3f3cbb; --ink: #17172b; --muted: #5b5b72; --soft: #f4f4fb; }
 * { box-sizing: border-box; }
+img { max-width: 100%; height: auto; }
 body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--ink); }
 a { color: var(--brand); }
 .wrap { max-width: 64rem; margin: 0 auto; padding: 0 1.25rem; }
 header.hero { background: var(--soft); padding: 3rem 0 2.5rem; }
-.hero .wrap { display: grid; gap: 2rem; align-items: center; grid-template-columns: 1fr; }
+.hero .wrap { display: grid; gap: 2rem; align-items: center; grid-template-columns: minmax(0, 1fr); }
 .brand { display: flex; align-items: center; gap: .75rem; font-weight: 700; }
 .brand img { width: 48px; height: 48px; border-radius: 12px; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 1rem 0 .75rem; }
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 34rem; }
 .cta { display: inline-block; margin-top: 1.25rem; padding: .85rem 1.5rem; border-radius: .6rem; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; }
 .cta:focus-visible, .cta:hover { background: var(--brand); }
-.hero img.shot { width: min(100%, 17rem); justify-self: center; border-radius: 1.25rem; box-shadow: 0 12px 40px rgba(23,23,43,.2); }
+.phone { display: block; width: min(100%, 17rem); justify-self: center; border: 7px solid var(--ink); border-radius: 2rem; background: var(--ink); box-shadow: 0 16px 40px rgba(23,23,43,.22); }
 section { padding: 3rem 0; }
 h2 { font-size: 1.6rem; margin: 0 0 1.25rem; }
 .features { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
@@ -49,11 +50,11 @@ h2 { font-size: 1.6rem; margin: 0 0 1.25rem; }
 .features h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
 .features p { margin: 0; color: var(--muted); }
 .gallery { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: 1rem; scroll-snap-type: x mandatory; }
-.gallery img { width: 15rem; flex: none; border-radius: 1rem; scroll-snap-align: start; border: 1px solid #e3e3ef; }
+.gallery .phone { width: 13.5rem; flex: none; scroll-snap-align: start; box-shadow: 0 8px 24px rgba(23,23,43,.15); }
 .faq dt { font-weight: 600; margin-top: 1.1rem; }
 .faq dd { margin: .25rem 0 0; color: var(--muted); }
 footer { background: var(--soft); padding: 2rem 0; color: var(--muted); font-size: .95rem; }
-@media (min-width: 48rem) { .hero .wrap { grid-template-columns: 1.3fr 1fr; } }
+@media (min-width: 48rem) { .hero .wrap { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -65,7 +66,7 @@ footer { background: var(--soft); padding: 2rem 0; color: var(--muted); font-siz
 <p class="lead">Track oil changes, repairs, fuel and car expenses in one simple Android app. Say it or scan it to log. No ads, no account, no subscription.</p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=app.torvo">Get Torvo on Google Play</a>
 </div>
-<img class="shot" src="assets/01-your-vehicles.webp" alt="Torvo home screen showing vehicles, overdue reminders and monthly spending" width="540" height="960">
+<img class="phone" src="assets/home.webp" alt="Torvo home screen showing vehicles, overdue reminders and monthly spending" width="540" height="1074">
 </div>
 </header>
 <main>
@@ -88,13 +89,13 @@ footer { background: var(--soft); padding: 2rem 0; color: var(--muted); font-siz
 <div class="wrap">
 <h2>See it in action</h2>
 <div class="gallery">
-<img src="assets/02-say-it.webp" alt="Adding a service entry by voice" loading="lazy" width="540" height="960">
-<img src="assets/03-log-service-fast.webp" alt="Logging a service with icon tiles" loading="lazy" width="540" height="960">
-<img src="assets/04-fuel-economy.webp" alt="Fuel economy and fill-up history" loading="lazy" width="540" height="960">
-<img src="assets/05-reminders.webp" alt="Maintenance reminders list" loading="lazy" width="540" height="960">
-<img src="assets/06-health-check.webp" alt="Vehicle health check" loading="lazy" width="540" height="960">
-<img src="assets/07-costs.webp" alt="Cost charts by month" loading="lazy" width="540" height="960">
-<img src="assets/08-backup-and-privacy.webp" alt="Backup, restore and export settings" loading="lazy" width="540" height="960">
+<img class="phone" src="assets/voice.webp" alt="Adding a service entry by voice" loading="lazy" width="540" height="1074">
+<img class="phone" src="assets/service.webp" alt="Logging a service with icon tiles" loading="lazy" width="540" height="1074">
+<img class="phone" src="assets/fuel.webp" alt="Fuel economy and fill-up history" loading="lazy" width="540" height="1074">
+<img class="phone" src="assets/reminders.webp" alt="Maintenance reminders list" loading="lazy" width="540" height="1074">
+<img class="phone" src="assets/health.webp" alt="Vehicle health check" loading="lazy" width="540" height="1074">
+<img class="phone" src="assets/costs.webp" alt="Cost charts by month" loading="lazy" width="540" height="1074">
+<img class="phone" src="assets/settings.webp" alt="Backup, restore and export settings" loading="lazy" width="540" height="1074">
 </div>
 </div>
 </section>
